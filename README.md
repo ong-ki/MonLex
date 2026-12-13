@@ -20,9 +20,13 @@
 
 ## Screenshots
 
-| Home (Dark) | Burmese Search | Word Detail | Home (Light) |
+| Home (Dark) | Home (Light) | Search ("တိုင်းပြည်") | Word Detail |
 | :---: | :---: | :---: | :---: |
-| ![Home Dark](docs/screenshots/home-dark.png) | ![Search Burmese](docs/screenshots/search-burmese.png) | ![Word Detail](docs/screenshots/word-detail.png) | ![Home Light](docs/screenshots/home-light.png) |
+| ![Home Dark](docs/screenshots/home-dark.png) | ![Home Light](docs/screenshots/home-light.png) | ![Search Burmese](docs/screenshots/search-burmese.png) | ![Word Detail](docs/screenshots/word-detail.png) |
+
+| Filter | Settings Menu | Add Word | History |
+| :---: | :---: | :---: | :---: |
+| ![Filter](docs/screenshots/filter.png) | ![Settings Menu](docs/screenshots/settings-menu.png) | ![Add Word](docs/screenshots/add-word.png) | ![History](docs/screenshots/history.png) |
 
 ## Download & Install
 
