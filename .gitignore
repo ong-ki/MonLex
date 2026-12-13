@@ -1,0 +1,34 @@
+# Gradle & Build outputs
+.gradle/
+.kotlin/
+build/
+app/build/
+**/build/
+*.apk
+*.aab
+
+# IDE & OS
+*.iml
+.idea/
+.DS_Store
+.directory
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Local config, secrets & signing keystores (NEVER COMMIT)
+local.properties
+keystore.properties
+*.jks
+*.keystore
+
+# Temporary & backup files
+*.bak
+*.tmp
+*~
+*.orig
+__pycache__/
+*.pyc
+
+# Large raw source PDFs (not needed in public repo)
+source/*.pdf

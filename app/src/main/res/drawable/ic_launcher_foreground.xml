@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- A closed book: spine and cover, with a serif M cut out -->
+    <path
+        android:fillColor="#F4F2EC"
+        android:fillType="evenOdd"
+        android:pathData="M39,26 L40.4,26 L40.4,74 L39,74 a4,4 0 0,1 -4,-4 L35,30 a4,4 0 0,1 4,-4 Z M42,26 L69,26 a4,4 0 0,1 4,4 L73,70 a4,4 0 0,1 -4,4 L42,74 Z M46.70,40.05 L53.00,40.05 L57.77,51.12 L62.18,40.05 L68.30,40.05 L68.30,41.40 L66.14,41.40 L66.14,55.80 L68.30,55.80 L68.30,57.15 L60.56,57.15 L60.56,55.80 L62.72,55.80 L62.72,43.65 L57.50,55.80 L56.78,55.80 L50.66,42.93 L50.66,55.80 L52.64,55.80 L52.64,57.15 L47.06,57.15 L47.06,55.80 L49.04,55.80 L49.04,41.40 L46.70,41.40 Z" />
+    <!-- Bookmark ribbon -->
+    <path
+        android:fillColor="#7AA2F7"
+        android:pathData="M61,74 L67,74 L67,82 L64,79.4 L61,82 Z" />
+</vector>
