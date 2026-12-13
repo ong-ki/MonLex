@@ -26,7 +26,7 @@
 
 ## Download & Install
 
-1. Go to the **[GitHub Releases](../../releases)** page and download the latest signed `app-release.apk`.
+1. Go to the **[GitHub Releases](https://github.com/ong-ki/MonLex/releases)** page and download the latest signed `app-release.apk`.
 2. Open the downloaded `.apk` on your Android device (Android 7.0 / API 24 or higher).
 3. If prompted, allow installing apps from your browser/file manager, then tap **Install**.
 
